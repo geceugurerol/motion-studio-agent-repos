@@ -66,3 +66,33 @@ Websites, not repos. Source: [@aymenpursue on X](https://x.com/aymenpursue/statu
 | [landdding.com](https://landdding.com) | Daily web design showcase with community upvotes |
 | [motionin.design](https://motionin.design) | Motion design |
 | [wonderlist.design](https://wonderlist.design) | 127 Figma website templates |
+
+## UI component libraries
+
+Source: [@stopslopai](https://x.com/stopslopai/status/2132092184308445690), [another post](https://x.com/stopslopai/status/2130988998889791561)
+
+| Site | What it is |
+| --- | --- |
+| [evilcharts.com](https://evilcharts.com) | Animated React chart components (Recharts, ECharts, shadcn/ui, Tailwind) |
+| [horizonx.so](https://horizonx.so) | Animated shader backgrounds, textures, mockups, Figma UI kits and React components |
+| [kobra.systems](https://kobra.systems) | 120+ shadcn/ui React components with motion and sound |
+| [beui.dev](https://beui.dev) | Animated components for React, Next.js and React Native |
+| [uiarc.dev](https://uiarc.dev) | Animated React components and blocks for shadcn and Next.js |
+| [boardui.com](https://boardui.com) | React components and templates for agentic products and dashboards |
+| [bencho.dev](https://bencho.dev) | Interactive UI components and micro-interactions for React |
+| [transitions.dev](https://transitions.dev) | Transitions |
+| [libraries.dev](https://libraries.dev) | UI libraries |
+
+## Design with AI
+
+Source: [@stopslopai](https://x.com/stopslopai/status/2131333762721935645)
+
+| Site | What it is |
+| --- | --- |
+| [motionsites.ai](https://motionsites.ai) | 1,000+ website templates, 3D sites and video backgrounds as prompts for AI coding tools |
+| [studio.motionsites.ai](https://studio.motionsites.ai) | MotionSites Studio, AI design agent for interactive websites |
+| [godly.website](https://godly.website) | Web design inspiration |
+| [recent.design](https://recent.design) | Design inspiration |
+| [land-book.com](https://land-book.com) | Landing page inspiration |
+| [60fps.design](https://60fps.design) | iOS app interactions recorded frame by frame |
+| [fontinlogo.com](https://fontinlogo.com) | Fonts used in famous brand logos |
