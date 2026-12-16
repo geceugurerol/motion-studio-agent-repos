@@ -147,3 +147,11 @@ Source: [https://x.com/stopslopai/status/2130212034646036934](https://x.com/stop
 | [reactbits.dev](https://reactbits.dev) |  |
 | [untitledui.com](https://untitledui.com) |  |
 | [refero.design](https://refero.design) |  |
+
+## A FREE website that turns your drawings or photos into graphic effects like thes
+
+Source: [https://x.com/stopslopai/status/2130025307088322783](https://x.com/stopslopai/status/2130025307088322783)
+
+| Link | What it is |
+| --- | --- |
+| [tooooools.app](https://tooooools.app) |  |
