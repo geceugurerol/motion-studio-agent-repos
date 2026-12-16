@@ -125,3 +125,11 @@ Websites, not repos.
 | [github.com/CreateJS/TweenJS](https://github.com/CreateJS/TweenJS) | A simple but powerful tweening / animation library for Javascript. Part of the CreateJS suite of libraries. |
 | [github.com/mattdesl/gifenc](https://github.com/mattdesl/gifenc) | fast GIF encoding |
 | [github.com/jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) | The fastest TypeScript animation engine on the web |
+
+## Designers, you need to save this. 👇
+
+Source: [https://x.com/stopslopai/status/2130595182751937021](https://x.com/stopslopai/status/2130595182751937021)
+
+| Link | What it is |
+| --- | --- |
+| [posts.design](https://posts.design) |  |
