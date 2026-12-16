@@ -232,3 +232,16 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [github.com/emilkowalski](https://github.com/emilkowalski) |  |
 | [github.com/vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | Guidelines for building interfaces on the Web. |
 | [github.com/jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | An agent skill that helps make your interface feel better. |
+
+## 15 resources for designers
+
+<!-- source: https://x.com/stopslopai/status/2129535882633871851 -->
+
+| Link | What it is |
+| --- | --- |
+| [slidshift.com](https://slidshift.com) |  |
+| [shotreel.app](https://shotreel.app) |  |
+| [neaticons.com](https://neaticons.com) |  |
+| [theinternetdesigns.com](https://theinternetdesigns.com) |  |
+| [scrolltide.co](https://scrolltide.co) |  |
+| [cta.gallery](https://cta.gallery) |  |
