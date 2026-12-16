@@ -2,7 +2,7 @@
 
 20 GitHub repos that turn a coding agent into a motion studio for animation, 3D, video and speech. Point your agent at them.
 
-Source: [@stopslopai on X](https://x.com/stopslopai/status/2132502133333242105)
+<!-- source: https://x.com/stopslopai/status/2132502133333242105 -->
 
 ## Agent and plugin foundations
 
@@ -52,7 +52,8 @@ Source: [@stopslopai on X](https://x.com/stopslopai/status/2132502133333242105)
 
 ## UI/UX design resources
 
-Websites, not repos. Source: [@aymenpursue on X](https://x.com/aymenpursue/status/2132430435951194155)
+Websites, not repos.
+<!-- source: https://x.com/aymenpursue/status/2132430435951194155 -->
 
 | Site | What it is |
 | --- | --- |
@@ -69,7 +70,7 @@ Websites, not repos. Source: [@aymenpursue on X](https://x.com/aymenpursue/statu
 
 ## UI component libraries
 
-Source: [@stopslopai](https://x.com/stopslopai/status/2132092184308445690), [another post](https://x.com/stopslopai/status/2130988998889791561)
+<!-- source: https://x.com/stopslopai/status/2132092184308445690 https://x.com/stopslopai/status/2130988998889791561 -->
 
 | Site | What it is |
 | --- | --- |
@@ -85,7 +86,7 @@ Source: [@stopslopai](https://x.com/stopslopai/status/2132092184308445690), [ano
 
 ## Design with AI
 
-Source: [@stopslopai](https://x.com/stopslopai/status/2131333762721935645)
+<!-- source: https://x.com/stopslopai/status/2131333762721935645 -->
 
 | Site | What it is |
 | --- | --- |
@@ -99,7 +100,7 @@ Source: [@stopslopai](https://x.com/stopslopai/status/2131333762721935645)
 
 ## If your UI looks like everyone else's, start with these 7 resources
 
-Source: [https://x.com/stopslopai/status/2132875282000290050](https://x.com/stopslopai/status/2132875282000290050)
+<!-- source: https://x.com/stopslopai/status/2132875282000290050 -->
 
 | Link | What it is |
 | --- | --- |
@@ -108,7 +109,7 @@ Source: [https://x.com/stopslopai/status/2132875282000290050](https://x.com/stop
 
 ## static UI is dead. give your agent these 14 repos:
 
-Source: [https://x.com/stopslopai/status/2132796663878086894](https://x.com/stopslopai/status/2132796663878086894)
+<!-- source: https://x.com/stopslopai/status/2132796663878086894 -->
 
 | Link | What it is |
 | --- | --- |
