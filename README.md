@@ -172,3 +172,19 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [github.com/jakubkrehel/skills](https://github.com/jakubkrehel/skills) | A collection of agent skills that help you build great interfaces. |
 | [github.com/oso95/scroll-world](https://github.com/oso95/scroll-world) | A skill that turn any brand into a scrollable 3D world landing page |
 | [github.com/google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
+
+## GOATED open-source animation repos for AI agents:
+
+<!-- source: https://x.com/Ethanm876/status/2132726287588548924 -->
+
+| Link | What it is |
+| --- | --- |
+| [github.com/remotion-dev/s](https://github.com/remotion-dev/s) |  |
+| [github.com/motion-canvas/](https://github.com/motion-canvas/) |  |
+| [github.com/motiondivision](https://github.com/motiondivision) |  |
+| [github.com/juliangarnier/](https://github.com/juliangarnier/) |  |
+| [github.com/ManimCommunity](https://github.com/ManimCommunity) |  |
+| [github.com/jeremyckahn/sh](https://github.com/jeremyckahn/sh) |  |
+| [github.com/airbnb/lottie-](https://github.com/airbnb/lottie-) |  |
+| [github.com/CreateJS/Tween](https://github.com/CreateJS/Tween) |  |
+| [github.com/blender/blender](https://github.com/blender/blender) | Official mirror of Blender |
