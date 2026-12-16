@@ -188,3 +188,15 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [github.com/airbnb/lottie-](https://github.com/airbnb/lottie-) |  |
 | [github.com/CreateJS/Tween](https://github.com/CreateJS/Tween) |  |
 | [github.com/blender/blender](https://github.com/blender/blender) | Official mirror of Blender |
+
+## If you design with AI, save this
+
+<!-- source: https://x.com/stopslopai/status/2128181322979901458 -->
+
+| Link | What it is |
+| --- | --- |
+| [landddding.com](https://landddding.com) |  |
+| [modulify.ai/templates](https://modulify.ai/templates) |  |
+| [on.design](https://on.design) |  |
+| [logotouse.com](https://logotouse.com) |  |
+| [paperanimation.ai](https://paperanimation.ai) |  |
