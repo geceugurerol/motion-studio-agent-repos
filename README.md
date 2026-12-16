@@ -210,3 +210,13 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [github.com/VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
 | [github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
 | [github.com/emilkowalski/skills](https://github.com/emilkowalski/skills) | Skills for Designers and Engineers. |
+
+## your vibe coded app looks like everyone else's. 4 skills that kill AI slop:
+
+<!-- source: https://x.com/stopslopai/status/2128812405056770470 -->
+
+| Link | What it is |
+| --- | --- |
+| [github.com/nextlevelbuild](https://github.com/nextlevelbuild) |  |
+| [impeccable.style](https://impeccable.style) |  |
+| [github.com/emilkowalski/s](https://github.com/emilkowalski/s) |  |
