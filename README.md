@@ -96,3 +96,12 @@ Source: [@stopslopai](https://x.com/stopslopai/status/2131333762721935645)
 | [land-book.com](https://land-book.com) | Landing page inspiration |
 | [60fps.design](https://60fps.design) | iOS app interactions recorded frame by frame |
 | [fontinlogo.com](https://fontinlogo.com) | Fonts used in famous brand logos |
+
+## If your UI looks like everyone else's, start with these 7 resources
+
+Source: [https://x.com/stopslopai/status/2132875282000290050](https://x.com/stopslopai/status/2132875282000290050)
+
+| Link | What it is |
+| --- | --- |
+| [appllama.io](https://appllama.io) |  |
+| [one.design](https://one.design) |  |
