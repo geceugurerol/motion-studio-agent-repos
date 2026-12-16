@@ -105,3 +105,22 @@ Source: [https://x.com/stopslopai/status/2132875282000290050](https://x.com/stop
 | --- | --- |
 | [appllama.io](https://appllama.io) |  |
 | [one.design](https://one.design) |  |
+
+## static UI is dead. give your agent these 14 repos:
+
+Source: [https://x.com/stopslopai/status/2132796663878086894](https://x.com/stopslopai/status/2132796663878086894)
+
+| Link | What it is |
+| --- | --- |
+| [github.com/airbnb/lottie-web](https://github.com/airbnb/lottie-web) | Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ |
+| [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) | JavaScript animation engine |
+| [github.com/motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | Visualize Your Ideas With Code |
+| [github.com/remotion-dev/skills](https://github.com/remotion-dev/skills) | Agent Skills |
+| [github.com/jonobr1/two.js](https://github.com/jonobr1/two.js) | A renderer agnostic two-dimensional drawing api for the web |
+| [github.com/lume/lume](https://github.com/lume/lume) | GPU-powered 3D HTML. ✨🧊 <lume-box size="1 2 3"> |
+| [github.com/ManimCommunity/manim](https://github.com/ManimCommunity/manim) | A community-maintained Python framework for creating mathematical animations. |
+| [github.com/franciscop/ola](https://github.com/franciscop/ola) | 🌊 Smooth animation library for interpolating numbers |
+| [github.com/konvajs/konva](https://github.com/konvajs/konva) | Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export. |
+| [github.com/CreateJS/TweenJS](https://github.com/CreateJS/TweenJS) | A simple but powerful tweening / animation library for Javascript. Part of the CreateJS suite of libraries. |
+| [github.com/mattdesl/gifenc](https://github.com/mattdesl/gifenc) | fast GIF encoding |
+| [github.com/jeremyckahn/shifty](https://github.com/jeremyckahn/shifty) | The fastest TypeScript animation engine on the web |
