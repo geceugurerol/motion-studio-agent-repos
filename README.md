@@ -133,3 +133,17 @@ Source: [https://x.com/stopslopai/status/2130595182751937021](https://x.com/stop
 | Link | What it is |
 | --- | --- |
 | [posts.design](https://posts.design) |  |
+
+## stop shipping websites that look AI-generated
+
+Source: [https://x.com/stopslopai/status/2130212034646036934](https://x.com/stopslopai/status/2130212034646036934)
+
+| Link | What it is |
+| --- | --- |
+| [21st.dev](https://21st.dev) |  |
+| [mobbin.com](https://mobbin.com) |  |
+| [ui.aceternity.com](https://ui.aceternity.com) |  |
+| [magicui.design](https://magicui.design) |  |
+| [reactbits.dev](https://reactbits.dev) |  |
+| [untitledui.com](https://untitledui.com) |  |
+| [refero.design](https://refero.design) |  |
