@@ -220,3 +220,15 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [github.com/nextlevelbuild](https://github.com/nextlevelbuild) |  |
 | [impeccable.style](https://impeccable.style) |  |
 | [github.com/emilkowalski/s](https://github.com/emilkowalski/s) |  |
+
+## 7 skills that kill AI slop:
+
+<!-- source: https://x.com/stopslopai/status/2129187893633597660 -->
+
+| Link | What it is |
+| --- | --- |
+| [affectui.com/](https://affectui.com/) |  |
+| [uizze.com](https://uizze.com) |  |
+| [github.com/emilkowalski](https://github.com/emilkowalski) |  |
+| [github.com/vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | Guidelines for building interfaces on the Web. |
+| [github.com/jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | An agent skill that helps make your interface feel better. |
