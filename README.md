@@ -255,6 +255,6 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [github.com/elvarofficial/teardown](https://github.com/elvarofficial/teardown) | A Claude Code skill that turns any machine into a 3D simulator you can take apart |
 | [github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects. |
 | [github.com/AirsupHQ/factory-skill](https://github.com/AirsupHQ/factory-skill) | Describe a factory in one line. Claude builds it as a live 3D simulation you can run. Real discrete event simulation, tilt-shift miniature. |
-| [april-zhu.com/tinycharts](https://april-zhu.com/tinycharts) | tinycharts by April Zhu: hand-drawn, clickable statechart sheets |
+| [april-zhu.com/tinycharts](https://april-zhu.com/tinycharts) | tinycharts by April Zhu: hand-drawn, clickable statechart sheets (fan-made [repo](https://github.com/tunglt1810/tinycharts)) |
 | [github.com/Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode) | Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec. |
 | [github.com/Garinmckayl/anima](https://github.com/Garinmckayl/anima) | A Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. |
