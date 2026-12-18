@@ -258,3 +258,14 @@ Source: [https://x.com/stopslopai/status/2129894185813561751](https://x.com/stop
 | [april-zhu.com/tinycharts](https://april-zhu.com/tinycharts) | tinycharts by April Zhu: hand-drawn, clickable statechart sheets (fan-made [repo](https://github.com/tunglt1810/tinycharts)) |
 | [github.com/Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode) | Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec. |
 | [github.com/Garinmckayl/anima](https://github.com/Garinmckayl/anima) | A Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. |
+
+## youtube da thumbail işini çözen 4 repo paylaşıyorum
+
+<!-- source: https://x.com/simulart/status/2133474523563368667 -->
+
+| Link | What it is |
+| --- | --- |
+| [github.com/AgriciDaniel/claude-youtube](https://github.com/AgriciDaniel/claude-youtube) | Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more. |
+| [github.com/Lovedevandgames/youtube-thumbnail-studio](https://github.com/Lovedevandgames/youtube-thumbnail-studio) | Brief-first, high-CTR YouTube thumbnails for Claude Code and Codex — strategist, art director, AI artist, retoucher and CTR QA in one skill. Image engine: Woso MCP (Nano Banana Pro, GPT Image 2.5, Seedream). |
+| [github.com/Samin12/thumbnail-engine](https://github.com/Samin12/thumbnail-engine) | YouTube thumbnail generator skill for Claude Code — Higgsfield MCP (Nano Banana Pro) engine, 4 concepts per run, comparison grid, built-in iteration. |
+| [github.com/maciejdzierzek/nano-banana-prompt-generator](https://github.com/maciejdzierzek/nano-banana-prompt-generator) | Claude plugin for Nano Banana (Gemini image) prompts. Claude.ai, Desktop & Code. Generation, editing, YouTube thumbnails, infographics. Try live: maciejdzierzek.com |
